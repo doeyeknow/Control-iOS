@@ -1,0 +1,25 @@
+name: Control
+options:
+  bundleIdPrefix: app.control
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  Control:
+    type: application
+    platform: iOS
+    sources:
+      - Control
+    info:
+      path: Control/Info.plist
+      properties:
+        CFBundleDisplayName: Control
+        UILaunchStoryboardName: ""
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.control.ios
+        MARKETING_VERSION: "0.1"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1,2"
